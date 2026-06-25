@@ -24,20 +24,22 @@ header h1 {
 
 
 .main-container {
-    display: flex;
-    justify-content: center;
+    display: grid;
+
+    /* Creates responsive columns */
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
     gap: 25px;
-    flex-wrap: wrap;
+    max-width: 1200px;
+    margin: auto;
 }
 
 
 .employee-card {
     background: white;
-    width: 100%;
-    max-width: 250px;
+    width: 100%;   /* Remove max-width restriction */
     padding: 20px;
     border-radius: 12px;
-    text-align: center;   
+    text-align: center;
     box-shadow: 0 5px 15px rgba(0,0,0,0.1);
     border: 1px solid #ddd;
     transition: 0.3s ease;
@@ -123,7 +125,29 @@ header h1 {
     background: #fff8dc;
 }
 
-/* ❌ HIDDEN CARD */
-.employee-card.hidden {
+/* HIDDEN CARD */
+/* .employee-card.hidden {
     display: none;
+} */
+
+/* tablet(2 card) */
+@media (max-width: 700px) {
+    .main-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+/* mobile(1 card) */
+@media (max-width: 400px) {
+    .main-container {
+        grid-template-columns: 1fr;
+    }
+
+    header h1 {
+        font-size: 1.5rem;
+    }
+
+    .actions button {
+        width: 100%;
+        margin: 5px 0;
+    }
 }
