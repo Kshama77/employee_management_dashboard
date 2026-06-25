@@ -1,0 +1,129 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: #f4f6f9;
+    padding: 20px;
+}
+
+
+header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+header h1 {
+    color: #2c3e50;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+
+.main-container {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+
+.employee-card {
+    background: white;
+    width: 100%;
+    max-width: 250px;
+    padding: 20px;
+    border-radius: 12px;
+    text-align: center;   
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    border: 1px solid #ddd;
+    transition: 0.3s ease;
+}
+
+
+.employee-card:hover {
+    transform: translateY(-8px);
+    background-color: #5c8fd2;
+}
+
+
+.employee-card img {
+    width: 90px;
+    height: 90px;
+    border-radius: 50%;
+    background: #ccc;
+    margin-bottom: 10px;
+}
+
+
+.employee-card ul {
+    list-style: none;
+    margin: 10px 0;
+}
+
+.employee-card li {
+    margin: 5px 0;
+    color: #444;
+}
+
+
+.status {
+    display: inline-block;
+    margin-top: 10px;
+    padding: 6px 12px;
+    border-radius: 20px;
+    color: white;
+    font-size: 13px;
+}
+
+.active { background: green; }
+.on-leave { background: orange; }
+.inactive { background: red; }
+
+
+.skills {
+    margin-top: 12px;
+}
+
+.skills span {
+    display: inline-block;
+    background: #e0e0e0;
+    padding: 5px 10px;
+    margin: 3px;
+    border-radius: 15px;
+    font-size: 12px;
+}
+
+.actions {
+    margin-top: 12px;
+}
+
+.actions button {
+    padding: 6px 10px;
+    margin: 3px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    background: #2c3e50;
+    color: white;
+    font-size: 12px;
+    transition: 0.3s;
+}
+
+.actions button:hover {
+    background: #1abc9c;
+}
+
+/* ⭐ TOP PERFORMER */
+.employee-card.gold {
+    border: 2px solid gold;
+    background: #fff8dc;
+}
+
+/* ❌ HIDDEN CARD */
+.employee-card.hidden {
+    display: none;
+}
